@@ -10,7 +10,7 @@ canvasWidth: 980
 highlighter: shiki
 lineNumbers: false
 mdc: true
-transition: slide-left
+transition: fade
 fonts:
   sans: Inter
   mono: JetBrains Mono
@@ -277,10 +277,14 @@ A bad output and what is wrong with it: <paste>
 
 <div>
 
+<v-clicks>
+
 - Give the agent your long prompt
 - Add one good output and one bad output
 - Ask for SKILL.md with a description and references
 - Read the draft and correct what's wrong
+
+</v-clicks>
 
 </div>
 </div>
@@ -708,9 +712,9 @@ Use it for a week, and ask the agent to update it every time the output is wrong
 <p class="desc">Three things I hope you take from this session.</p>
 
 <ol style="font-size:1.55rem;font-weight:600;line-height:1.45;margin-top:1rem">
-<li>Ask your agent to turn the prompt you keep pasting into a skill.</li>
-<li>Write a clear description, because the agent uses it to pick the skill.</li>
-<li>Update the skill every time the output is wrong.</li>
+<li v-click>Ask your agent to turn the prompt you keep pasting into a skill.</li>
+<li v-click>Write a clear description, because the agent uses it to pick the skill.</li>
+<li v-click>Update the skill every time the output is wrong.</li>
 </ol>
 
 <!--

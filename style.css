@@ -40,3 +40,53 @@
 .quiet h3 { color:var(--muted); }
 .slidev-layout a { border-bottom:none !important; color:inherit !important; text-decoration:none !important; pointer-events:none; }
 .slidev-layout th, .slidev-layout td { padding:.3rem .6rem !important; font-size:.95rem; }
+
+/* ---------- Motion (emil-animations: ease-out enters, transform/opacity only, <=300ms) ---------- */
+:root { --ease-out: cubic-bezier(0.23, 1, 0.32, 1); }
+@keyframes rise-in { from { opacity:0; transform:translateY(10px); } to { opacity:1; transform:none; } }
+@keyframes bar-in { from { transform:scaleX(0.2); opacity:0; } to { transform:scaleX(1); opacity:1; } }
+@keyframes band-in { from { transform:translateY(100%); } to { transform:none; } }
+
+.slidev-layout > * { animation: rise-in 300ms var(--ease-out) backwards; }
+.slidev-layout > *:nth-child(1) { animation-delay: 0ms; }
+.slidev-layout > *:nth-child(2) { animation-delay: 50ms; }
+.slidev-layout > *:nth-child(3) { animation-delay: 100ms; }
+.slidev-layout > *:nth-child(4) { animation-delay: 150ms; }
+.slidev-layout > *:nth-child(5) { animation-delay: 200ms; }
+.slidev-layout > *:nth-child(n+6) { animation-delay: 240ms; }
+.slidev-layout h1::after { transform-origin:left center; animation: bar-in 300ms var(--ease-out) 80ms backwards; }
+
+/* Diagrams reveal left to right */
+.flow > * { animation: rise-in 280ms var(--ease-out) backwards; }
+.flow > *:nth-child(1) { animation-delay: 150ms; }
+.flow > *:nth-child(2) { animation-delay: 190ms; }
+.flow > *:nth-child(3) { animation-delay: 230ms; }
+.flow > *:nth-child(4) { animation-delay: 270ms; }
+.flow > *:nth-child(5) { animation-delay: 310ms; }
+.flow > *:nth-child(6) { animation-delay: 350ms; }
+.flow > *:nth-child(7) { animation-delay: 390ms; }
+.flow > *:nth-child(8) { animation-delay: 430ms; }
+.flow > *:nth-child(9) { animation-delay: 470ms; }
+
+/* Title + Q&A slides */
+.title-wrap { animation: none !important; }
+.title-wrap > * { animation: rise-in 300ms var(--ease-out) backwards; }
+.title-wrap > *:nth-child(2) { animation-delay: 60ms; }
+.title-wrap > *:nth-child(3) { animation-delay: 120ms; }
+.title-wrap > *:nth-child(4) { animation-delay: 170ms; }
+.title-wrap > *:nth-child(5) { animation-delay: 220ms; }
+.title-foot { animation: band-in 300ms var(--ease-out) 200ms backwards !important; }
+
+/* Short, quiet slide transition */
+.fade-enter-active { transition: opacity 220ms var(--ease-out) !important; }
+.fade-leave-active { transition: opacity 150ms ease-in !important; }
+
+/* v-click reveals: small rise, interruptible transition */
+.slidev-vclick-target { transition: opacity 220ms var(--ease-out), transform 220ms var(--ease-out) !important; }
+.slidev-vclick-hidden { transform: translateY(6px); }
+
+@media (prefers-reduced-motion: reduce) {
+  .slidev-layout *, .slidev-layout *::after, .title-foot { animation: none !important; }
+  .slidev-vclick-target, .fade-enter-active, .fade-leave-active { transition: none !important; }
+  .slidev-vclick-hidden { transform: none; }
+}
