@@ -41,9 +41,9 @@ And how to turn it into a skill your AI agent can load by itself.
 
 ---
 
-<span class="eyebrow">Be honest</span>
+# The Long Prompt
 
-# You've pasted this prompt before.<br/><span class="accent">Probably more than once today.</span>
+<p class="desc">You've pasted this prompt before. Probably more than once today.</p>
 
 <div class="wall">
 You are a senior writer. Write in my voice. My voice is short and direct. Use short lines. Do not use em dashes. Do not use hashtags. Do not use words like unlock or game-changer. Use "I" and "you". Keep paragraphs short. Each paragraph has one job. Start every bullet with a capital letter. Never use label: value bullets. Do not invent facts. Do not invent my experience. If I give you a draft, keep my claim and my order. Make the smallest change. If it's a reply, keep it short. If it's a post, 100 to 250 words. Put references at the end, only one link. Mix Indonesian and English naturally. Keep tech terms in English. Do not add jokes I did not write. Check the length before you answer. Check if it still sounds like me. Oh and also, remember last time I said no colon setups. And... wait, did I already say no em dashes? You are a senior writer. Write in my voice. My voice is short and direct. Use short lines. Do not use em dashes. Do not use hashtags. Do not use words like unlock or game-changer. Use "I" and "you". Keep paragraphs short. Each paragraph has one job. Start every bullet with a capital letter...
@@ -60,9 +60,9 @@ So today I want to show what I do now.
 
 ---
 
-<span class="eyebrow">Quick intro</span>
+# About Me
 
-# Hi, I'm Aldi
+<p class="desc">Hi, I'm Aldi. I build AI tools and mentor engineers.</p>
 
 <div style="margin-top:1.2rem">
 
@@ -83,9 +83,9 @@ Everything in this talk comes from my own setup.
 
 ---
 
-<span class="eyebrow">The pain</span>
+# The Problem
 
-# Long prompts break quietly
+<p class="desc">Long prompts break quietly.</p>
 
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-top:1.4rem">
 <div class="card cold"><h3>Copy-paste drift</h3><p style="font-size:1.05rem">Every copy is a bit different. Which one is the real one?</p></div>
@@ -105,9 +105,9 @@ And your teammate can't use it, because it lives in your notes.
 
 ---
 
-<span class="eyebrow">Why we need something better</span>
+# Why Skills
 
-# The rules live in your head.<br/><span class="accent">The agent forgets them every chat.</span>
+<p class="desc">The rules live in your head. The agent forgets them every chat.</p>
 
 <div style="margin-top:1.4rem">
 
@@ -130,9 +130,9 @@ That file is a skill.
 
 ---
 
-<span class="eyebrow">Meet skills</span>
+# What Is a Skill
 
-# A skill is a named instruction file
+<p class="desc">A named instruction file the agent can find and load by itself.</p>
 
 <div class="flow">
   <div class="node">SKILL.md</div><div class="arrow">=</div>
@@ -163,9 +163,9 @@ Only when the task fits, it opens the whole file.
 
 ---
 
-<span class="eyebrow">Anatomy</span>
+# Anatomy of SKILL&#46;md
 
-# What's inside a SKILL.md
+<p class="desc">Four parts. This one is trimmed from a skill I use every day.</p>
 
 <div style="display:grid;grid-template-columns:1.5fr 1fr;gap:1.4rem;align-items:start">
 
@@ -196,7 +196,6 @@ description: >-
 - <span class="tag">body</span> the rules and steps
 - <span class="tag">references</span> extra files, opened only when needed
 
-<p class="muted" style="font-size:.9rem">Trimmed from my real skill.</p>
 </div>
 </div>
 
@@ -211,9 +210,9 @@ The agent only opens that file when it needs it.
 
 ---
 
-<span class="eyebrow">Side by side</span>
+# Prompt vs Skill
 
-# Prompt vs skill
+<p class="desc">A prompt you carry around. A skill you keep in one place.</p>
 
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;margin-top:1.2rem">
 <div class="card cold quiet">
@@ -248,9 +247,9 @@ You fix it once and every chat gets the fix.
 
 ---
 
-<span class="eyebrow">How to</span>
+# From Prompt to Skill
 
-# Turn a prompt into a skill
+<p class="desc">Five steps I follow every time.</p>
 
 <ol style="font-size:1.25rem;margin-top:1rem">
 <li v-click><b>Notice the repeat.</b> <span class="muted">Pasted it a few times? That's your candidate.</span></li>
@@ -272,9 +271,9 @@ Every time the output is wrong, I fix the skill file itself.
 
 ---
 
-<span class="eyebrow">The trigger</span>
+# The Description
 
-# Good description = good trigger
+<p class="desc">Good description, good trigger. The agent picks a skill from it alone.</p>
 
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;margin-top:1rem">
 <div>
@@ -300,7 +299,7 @@ description: Use for any writing request that
 </div>
 </div>
 
-<p style="margin-top:1.2rem">The agent picks a skill from the description alone.<br/>Say <b>when</b> to use it. Say <b>when not</b> to.</p>
+<p style="margin-top:1.2rem">Say <b>when</b> to use it. Say <b>when not</b> to.</p>
 
 <!--
 The agent picks a skill by reading the description.
@@ -313,9 +312,9 @@ And say when not to.
 
 ---
 
-<span class="eyebrow">Keep it small</span>
+# Keep It Small
 
-# One skill, one job
+<p class="desc">One skill, one job. Load more only when you need more.</p>
 
 <div style="display:grid;grid-template-columns:1fr 1.1fr;gap:2rem;margin-top:1rem;align-items:center">
 <div>
@@ -338,7 +337,7 @@ naufaldi-writing-voice/
 
 </div>
 
-<p class="muted" style="margin-top:1rem">This is called progressive disclosure. Load more only when you need more.</p>
+<p class="muted" style="margin-top:1rem">This is called progressive disclosure.</p>
 
 <!--
 Keep each skill small.
@@ -351,9 +350,9 @@ Less wasted context, better focus.
 
 ---
 
-<span class="eyebrow">My experience · 1 of 3</span>
+# My Writing Skill
 
-# My writing skill
+<p class="desc">From a long "write like me" prompt to one skill.</p>
 
 <div class="flow" style="margin-top:1rem">
   <div class="node">"Write like me"<br/><span style="font-weight:400;font-size:.85rem">long prompt, pasted every time</span></div>
@@ -384,9 +383,9 @@ Would I still feel that I wrote it?
 
 ---
 
-<span class="eyebrow">My experience · 2 of 3</span>
+# My Motion Skills
 
-# My motion skills
+<p class="desc">One skill holds the rules. One holds the process.</p>
 
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;margin-top:1rem">
 <div class="card cold">
@@ -400,8 +399,6 @@ Would I still feel that I wrote it?
 <p style="font-size:.95rem;font-family:'JetBrains Mono',monospace">PROMPT → CLIP (avoid)<br/>BRIEF → SYSTEM → FILM → REVIEW → BETTER SYSTEM</p>
 </div>
 </div>
-
-<p style="margin-top:1.2rem">One skill holds the rules. One holds the process.</p>
 
 <!--
 Second example, motion videos.
@@ -417,9 +414,9 @@ Build a system, make the film, review it, improve the system.
 
 ---
 
-<span class="eyebrow">My experience · 3 of 3</span>
+# Faldi Mode
 
-# Faldi mode, my engineering entry point
+<p class="desc">My entry point for engineering tasks.</p>
 
 <div style="display:grid;grid-template-columns:1.1fr 1fr;gap:1.6rem;margin-top:.8rem;align-items:start">
 <div>
@@ -455,9 +452,9 @@ It can't say done for a check it didn't see run.
 
 ---
 
-<span class="eyebrow">Where they live</span>
+# My ai-config Repo
 
-# All my skills sit in one repo
+<p class="desc">All my skills sit in one repo.</p>
 
 <div style="display:grid;grid-template-columns:1fr 1.1fr;gap:2rem;margin-top:1rem;align-items:center">
 
@@ -498,9 +495,9 @@ So when I fix a skill, I fix it once.
 
 ---
 
-<span class="eyebrow">Watch out</span>
+# Common Mistakes
 
-# Mistakes I made
+<p class="desc">I made all of these myself.</p>
 
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-top:1.4rem">
 <div class="card cold"><h3>Too broad</h3><p style="font-size:1.05rem">One skill for everything I do. Split it.</p></div>
@@ -520,9 +517,9 @@ Writing it once and never touching it again.
 
 ---
 
-<span class="eyebrow">Your homework</span>
+# Your Homework
 
-# Pick one prompt you repeat this week
+<p class="desc">Pick one prompt you repeat this week and turn it into a skill.</p>
 
 <div style="display:grid;grid-template-columns:1.3fr 1fr;gap:1.6rem;align-items:start">
 
@@ -566,9 +563,11 @@ Fix it every time it misses.
 
 ---
 
-<span class="eyebrow">If you remember three things</span>
+# Takeaways
 
-<div style="margin-top:2rem">
+<p class="desc">If you remember three things.</p>
+
+<div style="margin-top:1rem">
 <p class="big" style="font-size:2.6rem !important">Pasted it twice? <span class="accent">Make it a skill.</span></p>
 <p class="big" style="font-size:2.6rem !important;margin-top:1rem">The description is <span class="accent">the trigger.</span></p>
 <p class="big" style="font-size:2.6rem !important;margin-top:1rem">Every miss is <span class="accent">a new rule.</span></p>
