@@ -38,3 +38,5 @@
 .title-foot span { color:#fff; }
 .hl { background:var(--tint); padding:0 .3rem; border-radius:6px; }
 .quiet h3 { color:var(--muted); }
+.slidev-layout a { border-bottom:none !important; color:inherit !important; text-decoration:none !important; pointer-events:none; }
+.slidev-layout th, .slidev-layout td { padding:.3rem .6rem !important; font-size:.95rem; }
